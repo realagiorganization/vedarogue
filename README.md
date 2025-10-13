@@ -110,3 +110,4 @@ Notes:
 **Notes**
 - Requires either `curl` or `wget` to download, and `unzip` for zip archives.
 - `verify` is best-effort; provide `DATASET_SHA256` for integrity checking.
+
